@@ -9,7 +9,6 @@ It also tracks how fast acquired scenes actually show up in the swisstopo STAC c
 ## Acquisition Plan Sentinel-2 Switzerland
 | Acquisition Date   | Publish Date   |   Orbit | Platform   | Coverage                    |
 |:-------------------|:---------------|--------:|:-----------|:----------------------------|
-| 2026-12-24         | 2026-12-27     |     108 | S2B        | ![Coverage](assets/108.png) |
 | 2026-12-25         | 2026-12-28     |      22 | S2A        | ![Coverage](assets/22.png)  |
 | 2026-12-26         | 2026-12-29     |      65 | S2C        | ![Coverage](assets/65.png)  |
 | 2026-12-27         | 2026-12-30     |       8 | S2B        | ![Coverage](assets/8.png)   |
